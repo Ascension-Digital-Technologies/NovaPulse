@@ -1,0 +1,7 @@
+# NovaPulse v2.0 bootstrap config for validator 0
+network=1
+epoch=1
+peer=127.0.0.1:9001
+peer=127.0.0.1:9002
+peer=127.0.0.1:9003
+receipt=127.0.0.1:9100

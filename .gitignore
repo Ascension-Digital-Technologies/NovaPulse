@@ -1,0 +1,28 @@
+# Build outputs
+/build/
+/cmake-build-*/
+/out/
+/dist/
+
+# Runtime data
+/data/
+/logs/
+/reports/
+*.wal
+*.log
+
+# Generated validator keys
+/keys/genesis.txt
+/keys/validator-*.key
+*.pem
+*.key
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Python helper caches
+__pycache__/
+*.pyc
