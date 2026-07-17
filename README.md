@@ -155,3 +155,7 @@ This builds, tests, runs the correctness gate, runs the simulator, and confirms 
 ## License
 
 MIT. See [`LICENSE`](LICENSE).
+
+## Documentation
+
+Use the [documentation index](docs/README.md) to find protocol, simulator, devnet, networking, recovery, and performance material.
